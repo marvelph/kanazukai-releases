@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>かなづかい</title>
+    <item>
+      <title>0.1</title>
+      <pubDate>Thu, 31 Dec 2026 15:52:50 +0900</pubDate>
+      <sparkle:version>1</sparkle:version>
+      <sparkle:shortVersionString>0.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/marvelph/kanazukai-releases/releases/download/v0.1/Kanazukai-0.1.pkg" length="93327729" type="application/octet-stream" sparkle:installationType="package" sparkle:edSignature="HkPI1FKu9uKsTzrcXy6AwxN5JYxqbfpjfGxPeTPRrri9SVPTM9BWAGyLOvV8DKRoMnEPA0liiq5vIgeGXsEqCg=="/>
+    </item>
+  </channel>
+</rss>
