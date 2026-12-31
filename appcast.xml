@@ -3,13 +3,17 @@
   <channel>
     <title>かなづかい</title>
     <item>
-      <title>0.2</title>
-      <pubDate>Thu, 31 Dec 2026 16:12:17 +0900</pubDate>
-      <sparkle:version>2</sparkle:version>
-      <sparkle:shortVersionString>0.2</sparkle:shortVersionString>
+      <title>1.0</title>
+      <pubDate>Thu, 31 Dec 2026 19:02:09 +0900</pubDate>
+      <sparkle:version>3</sparkle:version>
+      <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
-      <description sparkle:descriptionFormat="markdown">更新を試すための版です。機能の変更はありません。</description>
-      <enclosure url="https://github.com/marvelph/kanazukai-releases/releases/download/v0.2/Kanazukai-0.2.pkg" length="93327770" type="application/octet-stream" sparkle:installationType="package" sparkle:edSignature="b6O6NL97Q7/niwojQhPKHqGZse8YMqSP98WAJbwxaxNUMeSggFwm+ekXbnG62oZaQKnJWZZyH6pIxKeHt+CkDg=="/>
+      <description sparkle:descriptionFormat="markdown">最初の版です。
+
+macOS標準の日本語入力に慣れた人が、いつもの操作のまま、LLMを使った変換に乗り換えられることを目指しています。
+
+macOS 27以降と、Appleシリコンを搭載したMacが必要です。</description>
+      <enclosure url="https://github.com/marvelph/kanazukai-releases/releases/download/v1.0/Kanazukai-1.0.pkg" length="93328906" type="application/octet-stream" sparkle:installationType="package" sparkle:edSignature="bd2oQ8PXlFPUdYNEbOl+WJ1LRbwPvZhzVPw+9tDa1MuqqeAlq44YCVZUkQM6U6/BPXgy3MlvWLrQJprK20OMAg=="/>
     </item>
   </channel>
 </rss>
