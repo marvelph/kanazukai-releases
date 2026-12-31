@@ -3,12 +3,13 @@
   <channel>
     <title>かなづかい</title>
     <item>
-      <title>0.1</title>
-      <pubDate>Thu, 31 Dec 2026 15:52:50 +0900</pubDate>
-      <sparkle:version>1</sparkle:version>
-      <sparkle:shortVersionString>0.1</sparkle:shortVersionString>
+      <title>0.2</title>
+      <pubDate>Thu, 31 Dec 2026 16:12:17 +0900</pubDate>
+      <sparkle:version>2</sparkle:version>
+      <sparkle:shortVersionString>0.2</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/marvelph/kanazukai-releases/releases/download/v0.1/Kanazukai-0.1.pkg" length="93327729" type="application/octet-stream" sparkle:installationType="package" sparkle:edSignature="HkPI1FKu9uKsTzrcXy6AwxN5JYxqbfpjfGxPeTPRrri9SVPTM9BWAGyLOvV8DKRoMnEPA0liiq5vIgeGXsEqCg=="/>
+      <description sparkle:descriptionFormat="markdown">更新を試すための版です。機能の変更はありません。</description>
+      <enclosure url="https://github.com/marvelph/kanazukai-releases/releases/download/v0.2/Kanazukai-0.2.pkg" length="93327770" type="application/octet-stream" sparkle:installationType="package" sparkle:edSignature="b6O6NL97Q7/niwojQhPKHqGZse8YMqSP98WAJbwxaxNUMeSggFwm+ekXbnG62oZaQKnJWZZyH6pIxKeHt+CkDg=="/>
     </item>
   </channel>
 </rss>
