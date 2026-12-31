@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>かなづかい</title>
+<meta name="description" content="いつもの操作のまま、LLMの変換へ。macOS用の日本語入力です。">
+<link rel="icon" type="image/png" href="icon.png">
+<style>
+:root {
+    color-scheme: light dark;
+    --text: light-dark(#1d1d1f, #ececee);
+    --sub: light-dark(#5c5c61, #a5a5aa);
+    --line: light-dark(#dcdce0, #3a3a3d);
+    --back: light-dark(#ffffff, #1c1c1e);
+    --accent: light-dark(#0b57c2, #7db4ff);
+    --button: #0b57c2;
+}
+body {
+    margin: 0;
+    background: var(--back);
+    color: var(--text);
+    font: 17px/1.9 -apple-system, "Hiragino Sans", sans-serif;
+    line-break: strict;
+    -webkit-text-size-adjust: 100%;
+}
+main {
+    max-width: 38em;
+    margin: 0 auto;
+    padding: 72px 24px 96px;
+}
+.icon {
+    display: block;
+    width: 128px;
+    height: 128px;
+    margin: 0 auto 16px;
+}
+header {
+    margin-bottom: 48px;
+    text-align: center;
+}
+h1 {
+    margin: 0;
+    font-size: 40px;
+    line-height: 1.3;
+}
+.lead {
+    margin: 8px 0 0;
+    color: var(--sub);
+    font-size: min(20px, 4.8vw);
+}
+h2 {
+    margin: 56px 0 16px;
+    padding-top: 32px;
+    border-top: 1px solid var(--line);
+    font-size: 22px;
+    line-height: 1.5;
+}
+p {
+    margin: 0 0 1.1em;
+}
+ul {
+    margin: 0;
+    padding-left: 1.3em;
+}
+li {
+    margin-bottom: 0.7em;
+}
+a {
+    color: var(--accent);
+    overflow-wrap: anywhere;
+}
+.download {
+    display: inline-block;
+    margin: 8px 0 12px;
+    padding: 10px 28px;
+    border-radius: 10px;
+    background: var(--button);
+    color: #ffffff;
+    font-weight: 600;
+    text-decoration: none;
+}
+.download:hover {
+    text-decoration: underline;
+}
+.download:focus-visible {
+    outline: 3px solid var(--accent);
+    outline-offset: 3px;
+}
+</style>
+</head>
+<body>
+<main>
+<header>
+<img class="icon" src="icon.png" alt="">
+<h1>かなづかい</h1>
+<p class="lead">いつもの操作のまま、LLMの変換へ。</p>
+</header>
+
+<p>かなづかいは、macOS用の日本語入力です。「ことえり」や、その後継のmacOS標準の日本語入力に慣れた人が、苦労なく乗り換えられることを目標に、慎重に設計しています。</p>
+<p>LLMを採用した日本語入力が増え、興味を持っている人も多いと思います。けれども、乗り換えるのは簡単ではありません。どんな作業をしているときも日本語を入力していて、それを何年も続けてきたからです。変換の良さに惹かれても、操作に慣れることができず、元の日本語入力に戻った人もいるのではないでしょうか。</p>
+<p>かなづかいの心臓部である変換エンジンは、LLMを採用した日本語入力「azooKey」と共通です。azooKeyの開発者のすばらしい仕事の成果を、より多くの人が受け取れるようになれば嬉しいです。</p>
+
+<h2>ダウンロード</h2>
+<p><a class="download" href="https://github.com/marvelph/kanazukai-releases/releases/download/v1.0/Kanazukai-1.0.pkg">かなづかいをダウンロード</a></p>
+<ul>
+<li>macOS 27以降と、Appleシリコンを搭載したMacが必要です。</li>
+<li>ダウンロードしたファイルを開いてインストールし、ログアウトして、ログインし直してください。「かなづかいセットアップ」が開くので、そこで有効にすると使えます。</li>
+<li>新しい版が出ると、ログインしたときにお知らせします。</li>
+<li>削除は、アプリケーションフォルダーの「かなづかいセットアップ」からできます。</li>
+</ul>
+
+<h2>入力した内容の扱い</h2>
+<p>日本語入力は、キー入力をすべて受け取るソフトです。かなづかいは、次のように扱います。</p>
+<ul>
+<li><strong>入力した内容を、外に送ることはありません。</strong>LLMも含めて、変換はすべてMacの中で行います。</li>
+<li><strong>学習データは、Macの中に保存します。</strong>変換の結果を次の変換に生かすためのもので、入力した言葉が含まれます。設定で、学習を止めることも、消すこともできます。かなづかいを削除しても残るので、不要なら先に設定で消してください。</li>
+<li><strong>ユーザ辞書と連絡先は、変換の候補に出すためだけに読みます。</strong>連絡先から読むのは、名前と会社名、そのふりがなだけで、許可しなければ読みません。</li>
+<li><strong>通信するのは、更新の確認とダウンロードだけです。</strong>「かなづかいセットアップ」が、このサイトとGitHubに接続します。入力した内容は含まれません。</li>
+</ul>
+
+<h2>開発とサポート</h2>
+<p>かなづかいは、西代健児が個人の趣味で開発しています。インストーラには、開発者の証明書（Kenji Nishishiro）で署名しています。</p>
+<p>無料で使えますが、動作の保証はできません。不具合や気づいたことは、<a href="mailto:kanazukai@programmershigh.org">kanazukai@programmershigh.org</a> に知らせてください。すべてに対応できるとは限りません。</p>
+<p>azooKeyの開発者が作ったものではありません。かなづかいについて、azooKeyの開発者に問い合わせないようお願いします。</p>
+</main>
+</body>
+</html>
